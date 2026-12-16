@@ -1,0 +1,16 @@
+# Muse 線存檔（與 GPT 線平行）
+
+這裡是 Muse 遊玩介面的進度，與 repo 根目錄的 GPT 線存檔（CURRENT_STATE.md、campaign/、transcripts/、characters/）平行進行、互不覆寫，用來比較兩邊差異。根目錄與 dm-only/ 對 Muse 線唯讀，只作規則與世界基準；不要把 GPT 線後續劇情併入 Muse 線。
+
+## 檔案
+- `CURRENT_STATE.md`：Muse 線目前場景、時間、地點、待判定、玩家狀態、在場名冊。
+- `campaign-save.md`：劇情概要、任務、情報分級、人物已知情報。
+- `characters.json`：人物名冊（slug 註冊表）。兩邊都用同一組 slug 指同一個人；新人物先查這裡有沒有既有 slug，不要同一個人開兩個 slug。
+- `characters/<slug>.webp.b64`：人物肖像，base64 文字檔，解碼即 webp 圖。`characters/portraits.json` 記錄每張的 sha256 與大小，驗證兩邊是同一張臉。
+- `transcripts/session_muse_001.md`：Muse 線介面內對話紀錄。
+
+## 肖像規則（兩邊一致的關鍵）
+- 肖像以 repo 為準：要畫某人之前，先看 `muse/characters/<slug>.webp.b64` 或根目錄 `characters/<slug>.webp.b64` 是否已存在；存在就直接用那張，絕不重畫一張不同的臉。
+- 新畫的肖像必須上傳到 repo（Muse 線放 `muse/characters/`，GPT 線放 `characters/`），檔名一律 `<slug>.webp.b64`（base64 文字），並更新 portraits.json 的 sha256。
+- 玩家未曾親眼見過長相的人（只聽過名字/傳聞，如紅手）不畫肖像、不建肖像檔，characters.json 中 faceKnown 為 false；親眼見到那回合才畫。
+- 身分揭曉（兩筆其實是同一人）時合併成一筆：保留見過的那張臉與 slug，被併掉的名字記入 aliases，不要讓同一人以兩個條目並存。

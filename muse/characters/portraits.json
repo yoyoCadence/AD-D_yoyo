@@ -1,0 +1,71 @@
+{
+  "note": "Muse 線人物肖像索引：portrait 為 repo 內 base64 文字檔（每行 76 字），解碼即 webp 圖；sha256 與 bytes 為解碼後圖檔的雜湊與大小，驗證兩邊是同一張臉。未曾見面的人（faceKnown=false）沒有肖像，不在此列。",
+  "portraits": {
+    "aeryn-vael": {
+      "portrait": "muse/characters/aeryn-vael.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 521302,
+      "sha256": "20a831f7a8f8752b313515d8ea512e16a4ae24a53e1e7a837ef40793846827c9"
+    },
+    "torch-archer": {
+      "portrait": "muse/characters/torch-archer.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 607026,
+      "sha256": "53cd99efc7fcc08f1dbed2d161542620628c57c3f7f36638344d5f1ec0e9c902"
+    },
+    "cloaked-leader": {
+      "portrait": "muse/characters/cloaked-leader.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 437436,
+      "sha256": "19b9da1f8ba144c53e1d731d757f4aa2b845dbf579f9ceebe0e02c8abac3e2cf"
+    },
+    "camp-archer": {
+      "portrait": "muse/characters/camp-archer.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 487874,
+      "sha256": "8f5bbbea005bf898fc3beba7f3795c716cd5dcaaceea95886ae02b201d50ecaf"
+    },
+    "chainmail-brute": {
+      "portrait": "muse/characters/chainmail-brute.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 592650,
+      "sha256": "38b4c960f00328b932ff2160591fce41c854f4a16896ab26c90d1a758ef61630"
+    },
+    "marek-dorn": {
+      "portrait": "muse/characters/marek-dorn.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 587458,
+      "sha256": "dbee5480608a4fc8006525a7a725f375a2bc21424609ae67b7fe1f77560aeb24"
+    },
+    "lysa-venn": {
+      "portrait": "muse/characters/lysa-venn.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 508164,
+      "sha256": "519ee29aaa8aa390028f25bad5444c198329d65268c8e509c4fcd195e8c0b5da"
+    },
+    "edric-halven": {
+      "portrait": "muse/characters/edric-halven.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 506458,
+      "sha256": "f8fe20d104e1770478f892b81de54d9bb3c2ebcfc01b6ea2cb7c180555d76ee1"
+    },
+    "grik": {
+      "portrait": "muse/characters/grik.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 650978,
+      "sha256": "b59cca347981e8e1f1dc5d438871e3003eec11b4e69c0eb8e2f028e687d4d03b"
+    },
+    "mok": {
+      "portrait": "muse/characters/mok.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 545506,
+      "sha256": "329d5995c05964c90d22596db64fee9de3f5883786f2fed8684130684b1f83a4"
+    },
+    "theren": {
+      "portrait": "muse/characters/theren.webp.b64",
+      "contentType": "image/webp",
+      "bytes": 527010,
+      "sha256": "83fe751e0a9c32b7df47cdc63071b6f341048ea0fca316dbb622c939e14b6ed0"
+    }
+  }
+}
