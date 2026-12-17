@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0",
+  "game_time": "深秋第18日 10:15",
+  "world": "Aevira",
+  "continent": "Lotharen",
+  "country": "Valden",
+  "province": "Duskvale March",
+  "units": {
+    "coordinates": "km approximate relative to Greybridge; north=+y, east=+x",
+    "regional_edges": "road km",
+    "local_edges": "typical walking time in minutes",
+    "precedence": "Recorded journey outcomes override estimates; no unexplored secret nodes in this player-facing file."
+  },
+  "local": {
+    "nodes": [
+      {
+        "id": "G",
+        "en": "Greybridge",
+        "zh": "灰橋鎮",
+        "x_km": 0,
+        "y_km": 0,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "player_known"
+      },
+      {
+        "id": "M",
+        "en": "Old Mill",
+        "zh": "北方舊磨坊",
+        "x_km": 0,
+        "y_km": 5.8,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "player_known"
+      },
+      {
+        "id": "J",
+        "en": "Forest Junction",
+        "zh": "林間岔路",
+        "x_km": 0.6,
+        "y_km": 4.6,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "player_known"
+      },
+      {
+        "id": "C",
+        "en": "Carriage Site",
+        "zh": "馬車案發地",
+        "x_km": 0,
+        "y_km": 2.6,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "player_known"
+      },
+      {
+        "id": "Q",
+        "en": "Old Quarry",
+        "zh": "舊採石坑",
+        "x_km": 1,
+        "y_km": 2.2,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "player_known"
+      },
+      {
+        "id": "B",
+        "en": "Outer Meeting Point",
+        "zh": "部落外圍會合點",
+        "x_km": 2,
+        "y_km": 3.6,
+        "coordinate_certainty": "approximate_new_baseline",
+        "visibility": "Aeryn_and_informed_NPCs_only"
+      }
+    ],
+    "edges": [
+      {
+        "a": "M",
+        "b": "J",
+        "minutes_min": 20,
+        "minutes_max": 20,
+        "source": "new segment of existing 60-minute route"
+      },
+      {
+        "a": "J",
+        "b": "C",
+        "minutes_min": 40,
+        "minutes_max": 40,
+        "source": "current observed estimate from encounter"
+      },
+      {
+        "a": "M",
+        "b": "B",
+        "minutes_min": 60,
+        "minutes_max": 75,
+        "source": "existing estimate, actual 60 this morning"
+      },
+      {
+        "a": "Q",
+        "b": "B",
+        "minutes_min": 35,
+        "minutes_max": 45,
+        "source": "existing"
+      },
+      {
+        "a": "G",
+        "b": "C",
+        "minutes_min": 45,
+        "minutes_max": 60,
+        "source": "new typical daylight estimate"
+      },
+      {
+        "a": "C",
+        "b": "Q",
+        "minutes_min": 15,
+        "minutes_max": 25,
+        "source": "new typical daylight estimate"
+      }
+    ]
+  },
+  "region": {
+    "nodes": [
+      {
+        "id": "G",
+        "en": "Greybridge",
+        "zh": "灰橋鎮",
+        "x_km": 0,
+        "y_km": 0,
+        "population_est": 1600
+      },
+      {
+        "id": "HW",
+        "en": "Harvestwick",
+        "zh": "麥灣",
+        "x_km": 0,
+        "y_km": -15,
+        "population_est": 380
+      },
+      {
+        "id": "SF",
+        "en": "Stoneford",
+        "zh": "石渡",
+        "x_km": 28,
+        "y_km": -2,
+        "population_est": 900
+      },
+      {
+        "id": "WM",
+        "en": "Westmere",
+        "zh": "西澤",
+        "x_km": -36,
+        "y_km": 0,
+        "population_est": 650
+      },
+      {
+        "id": "BW",
+        "en": "Brookwatch",
+        "zh": "溪望",
+        "x_km": 0,
+        "y_km": 38,
+        "population_est": 720
+      },
+      {
+        "id": "RH",
+        "en": "Ravenholt",
+        "zh": "灰鴉堡",
+        "x_km": 0,
+        "y_km": -50,
+        "population_est": 5500
+      },
+      {
+        "id": "NP",
+        "en": "Northpass",
+        "zh": "北隘",
+        "x_km": 4,
+        "y_km": 102,
+        "population_est": 430
+      },
+      {
+        "id": "DC",
+        "en": "Dawncrown",
+        "zh": "晨冠城",
+        "x_km": 12,
+        "y_km": -215,
+        "population_est": 48000
+      }
+    ],
+    "edges": [
+      {
+        "a": "G",
+        "b": "HW",
+        "road_km": 17
+      },
+      {
+        "a": "G",
+        "b": "SF",
+        "road_km": 32
+      },
+      {
+        "a": "G",
+        "b": "WM",
+        "road_km": 42
+      },
+      {
+        "a": "G",
+        "b": "BW",
+        "road_km": 44
+      },
+      {
+        "a": "HW",
+        "b": "RH",
+        "road_km": 39
+      },
+      {
+        "a": "BW",
+        "b": "NP",
+        "road_km": 70
+      },
+      {
+        "a": "RH",
+        "b": "DC",
+        "road_km": 178
+      }
+    ]
+  },
+  "travel": {
+    "good_road_foot_km_per_day": [
+      24,
+      30
+    ],
+    "mixed_wild_foot_km_per_day": [
+      16,
+      22
+    ],
+    "rough_foot_km_per_day": [
+      10,
+      16
+    ],
+    "horse_km_per_day": [
+      35,
+      45
+    ],
+    "wagon_km_per_day": [
+      20,
+      30
+    ]
+  },
+  "restrictions": [
+    "Local and regional coordinates are approximate; do not choose precise ambush or line-of-sight positions using them.",
+    "No hidden residence, unvisited site, or core plot truth is encoded.",
+    "Do not infer that every traveller has a map with these coordinates."
+  ]
+}

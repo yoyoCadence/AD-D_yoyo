@@ -2,11 +2,12 @@
 
 本 Repo 是 AD&D 2e 長期單人戰役記憶庫，不是固定故事、遊戲程式或官方模組。
 
-**開始新對話：**請讀 README、CURRENT_STATE.md、campaign/ADnD2e_Greybridge_Campaign_Save.md，以及由 DM 私下讀取 dm-only/ADnD2e_Greybridge_DM_Only.md，及 dm-only/world_updates.md，再從待執行行動接續。歷史只按需搜尋，不一次載入所有檔案。
+**開始新對話：**請讀 README、CURRENT_STATE.md、campaign/ADnD2e_Greybridge_Campaign_Save.md，以及由 DM 私下讀取 dm-only/ADnD2e_Greybridge_DM_Only.md，及 dm-only/world_updates.md、dm-only/world_atlas_baseline.md；自由旅行與區域地圖查 world/ATLAS.md、world/geography.json，再從待執行行動接續。歷史只按需搜尋，不一次載入所有檔案。
 
 ## 檔案
 - CURRENT_STATE.md：精簡即時狀態，優先讀。
 - campaign/：完整玩家已知存檔（含世界、角色、金流、契約、主持規約）。
+- world/：玩家版世界圖誌、國家及地區、可供計算的道路與局部地點資料。含角色已知但 NPC 未必知道的地點；不含核心劇透。
 - dm-only/：重大劇透；鎖定世界基準，玩家不要閱讀。原始 v1.0 不覆寫，新增變動另記於 world_updates.md。
 - transcripts/：可取得的對話摘錄與歷史；原始逐字稿與摘要不可混稱。
 - references/：玩家提供的參考資料，區分計畫與已發生事實。
@@ -24,6 +25,6 @@
 目前無法從連接工具取得整個聊天最早期逐字稿；瀏覽器連接不可用，已存的早期資料是摘要與玩家提供的 PDF 可提取文字。transcripts 初始檔為可見區間的部分原文和回覆摘錄，並非全量匯出。完整原文待 ChatGPT 匯出或提供來源後補錄。PDF 原始二進位尚未同步。
 Repo 初始化時為 public；dm-only 只是目錄命名，非權限隔離。建議擁有人改為 private，避免公開劇透與私人對話。
 
-## 最新接續點（v2.8）
-2026-12-16：深秋第18日 08:35，部落外圍。艾瑞恩已完成 Detect Magic 記憶，交差物及名牌已檢查，五人準備往北方舊磨坊，但尚未出發、尚未公布或擲旅途骰。下次直接從出發前行動接續，不因存檔推進時間。
-自訂休息、法術及回溯規則見 campaign 存檔第8節補充；階段性同步。最新對話摘錄見 transcripts/session_003_dawn_preparation.md。
+## 最新接續點（v2.9）
+2026-12-17：深秋第18日10:15，灰橋北方林間岔路。艾瑞恩提前抵達並與 Grik、Mok、Silas、Dain、Brann 自然巧遇，距事故地約40分鐘；Silas 問今天打算去哪兒。等待玩家回答，尚未加入隊伍。Lysa 自主跟蹤（疑似領頭者留磨坊），Marek 外圍接應；不重骰旅途3、路線預判11，不因圖誌或存檔推進時間。
+世界圖誌初建：埃維拉／洛薩恩／瓦爾登王國／暮河邊境領。詳 world/ATLAS.md、world/geography.json；DM 局部場景、獨立事件基準見 dm-only/world_atlas_baseline.md。既有核心真相與時間不改；最新對話摘錄見 transcripts/session_004_mill_and_atlas.md。
