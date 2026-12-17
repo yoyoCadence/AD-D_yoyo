@@ -25,6 +25,6 @@
 目前無法從連接工具取得整個聊天最早期逐字稿；瀏覽器連接不可用，已存的早期資料是摘要與玩家提供的 PDF 可提取文字。transcripts 初始檔為可見區間的部分原文和回覆摘錄，並非全量匯出。完整原文待 ChatGPT 匯出或提供來源後補錄。PDF 原始二進位尚未同步。
 Repo 初始化時為 public；dm-only 只是目錄命名，非權限隔離。建議擁有人改為 private，避免公開劇透與私人對話。
 
-## 最新接續點（v2.9）
-2026-12-17：深秋第18日10:15，灰橋北方林間岔路。艾瑞恩提前抵達並與 Grik、Mok、Silas、Dain、Brann 自然巧遇，距事故地約40分鐘；Silas 問今天打算去哪兒。等待玩家回答，尚未加入隊伍。Lysa 自主跟蹤（疑似領頭者留磨坊），Marek 外圍接應；不重骰旅途3、路線預判11，不因圖誌或存檔推進時間。
-世界圖誌初建：埃維拉／洛薩恩／瓦爾登王國／暮河邊境領。詳 world/ATLAS.md、world/geography.json；DM 局部場景、獨立事件基準見 dm-only/world_atlas_baseline.md。既有核心真相與時間不改；最新對話摘錄見 transcripts/session_004_mill_and_atlas.md。
+## 最新接續點（v2.10）
+2026-12-17：深秋第18日11:30，馬車事故現場。限定30分鐘搜索已結束，Silas決定帶Grik/Mok返回如實回報（未確認死亡、有混雜足跡但無法識別），尚未出發。Silas向艾瑞恩致謝並詢問接下來打算。等待玩家回答，未支付3 gp或尾款；Lysa自主跟蹤、Marek外圍接應。不得重骰已完成判定，不因存檔自動推進時間。
+世界圖誌：埃維拉／洛薩恩／瓦爾登王國／暮河邊境領。詳 world/ATLAS.md、world/geography.json；DM 局部場景、獨立事件基準見 dm-only/world_atlas_baseline.md。最新對話摘錄見 transcripts/session_005_carriage_search.md。
