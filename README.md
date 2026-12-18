@@ -19,14 +19,15 @@
 2. 保存新對話原文（可取得的範圍）；用連續 session 編號或日期分段，清楚標註缺漏、摘錄、原文格式轉換。已存原文不改寫。
 3. DM-only 基準保持不可變；另增時間軸及幕後變更記錄，區分新設定、NPC 行動及骰運，不事後修改真相。
 4. 追加 novel/STRATEGY_JOURNAL.md 與 novel/DECISION_TREE.md：保存玩家和AI公開共創的方向、補全、反駁與具體說詞，含備選、未採用、事後復盤及決定理由；明標執行狀態與實際結果，不把未做的事寫成正史。此與階段性存檔同時進行，不逐輪打斷。
-5. 確認金流及因果一致，提交 Git commit，讀回驗證。更新失敗時告知玩家，不假裝已同步。
-6. 下次從已保存的待判定繼續，不因存檔而前進時間，不限制玩家離開原地區。
+5. 同步角色設定：階段性存檔時檢查新外貌、衣著特徵、傷勢／身分及已知情報，區分永久形象、暫時狀態與對外說詞。共用 slug 及既有肖像，僅在首次見到臉或玩家明確更正外貌設定時更新（附人物名冊、原圖/校驗）；未見真容者不畫。共享視覺勘誤不覆寫 Muse 平行線劇情。
+6. 確認金流及因果一致，提交 Git commit，讀回驗證。更新失敗時告知玩家，不假裝已同步。
+7. 下次從已保存的待判定繼續，不因存檔而前進時間，不限制玩家離開原地區。
 
 ## 初始化及完整性
 2026-12-16：同步既有兩份 MD 原始位元組（Git blob SHA：玩家 c6b4a4abbf2cad323fcc2ece95f0407deeea1424；DM 8224bb1b350ed9ad65be09e24cf44494afd9543d）。DM 原始 SHA-256：176d22b21e10d1d712a44c26da6bc83cf1d5910aafbe8f93feae89bbb8bb0fe9。
 目前無法從連接工具取得整個聊天最早期逐字稿；瀏覽器連接不可用，已存的早期資料是摘要與玩家提供的 PDF 可提取文字。transcripts 初始檔為可見區間的部分原文和回覆摘錄，並非全量匯出。完整原文待 ChatGPT 匯出或提供來源後補錄。PDF 原始二進位尚未同步。
 Repo 初始化時為 public；dm-only 只是目錄命名，非權限隔離。建議擁有人改為 private，避免公開劇透與私人對話。
 
-## 最新接續點（v2.11）
-2026-12-18：深秋第18日11:31，馬車事故現場。Silas對第三方證詞有好感，但間接說服D20=12結果為暫不帶艾瑞恩一起交差。等待玩家決定下一個行動（可探詢Silas工作需求、其他合理方案或放行）；公開共同構想的新話術尚未說出口。原搜索已結束，小組尚未出發；Lysa跟蹤與Marek接應維持。不得重骰已完成的12，也不因小說素材或存檔推進時間。
-世界圖誌見 world/ATLAS.md、world/geography.json；DM局部場景與獨立時鐘見 dm-only/world_atlas_baseline.md。小說素材與決策路徑見 novel/README.md、novel/STRATEGY_JOURNAL.md、novel/DECISION_TREE.md（創作素材不替代戰役存檔）；最新對話摘錄見 transcripts/session_006_invitation_and_novel.md。
+## 最新接續點（v2.12）
+2026-12-18：深秋第18日11:36，馬車事故現場。Silas婉拒帶艾瑞恩交差後，雙方轉談可能的未來委託；艾瑞恩提出由鎮上金匠代收口信，Silas同意可日後留話，但提醒先知會金匠。金匠尚未承諾，店名尚未在對話確立；不透露Edric授權或隱藏禮物。原搜索已結束，Silas、Dain、Brann與Grik/Mok尚未出發；Lysa自主跟蹤、Marek遠處接應維持。等待玩家自行決定下一步，不預設已加入紅手、已獲工作或付款；不重骰12。
+世界圖誌見 world/ATLAS.md、world/geography.json；小說素材見 novel/README.md、novel/STRATEGY_JOURNAL.md、novel/DECISION_TREE.md；最新對話摘錄見 transcripts/session_007_contact_and_portrait.md。角色共享肖像與名冊見 muse/characters.json、muse/characters/portraits.json；新版Theren肖像見 muse/characters/theren.webp.b64。

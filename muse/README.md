@@ -14,7 +14,8 @@
 - `map.json`：Muse 線地圖知識狀態（目前位置 slug、各層地點的 visited/heard/unknown 分級）。世界地理基準是根目錄 `world/ATLAS.md` 與 `world/geography.json`（玩家版，兩線共用）；unknown 地點不寫名稱。親訪、嚮導帶路或取得地圖才解鎖，不自動全開；部落外圍只對艾瑞恩與知情 NPC 顯示，安全住處與部落核心永不標圖。
 
 ## 肖像規則（兩邊一致的關鍵）
-- 肖像以 repo 為準：要畫某人之前，先看 `muse/characters/<slug>.webp.b64` 或根目錄 `characters/<slug>.webp.b64` 是否已存在；存在就直接用那張，絕不重畫一張不同的臉。
+- 肖像以 repo 為準：要畫某人之前，先看 `muse/characters/<slug>.webp.b64` 或根目錄 `characters/<slug>.webp.b64` 是否已存在；存在就直接用那張，不擅自重畫不同的臉。例外：玩家明確補定或更正永久外貌（例如 v2.12 Theren 女性精靈勘誤），才可替換現有共享肖像並同步名冊與校驗值；兩線遊戲進度與獨立情報不因此互相覆寫。
+- 每次階段性存檔檢查永久外貌及暫時狀態（傷勢、衣著、身分等）；僅有暫時狀態改變，記文字即可，不必重畫。同一角色已有共享肖像時維持原路徑，避免兩張不同臉。
 - 新畫的肖像必須上傳到 repo（Muse 線放 `muse/characters/`，GPT 線放 `characters/`），檔名一律 `<slug>.webp.b64`（base64 文字），並更新 portraits.json 的 sha256。
 - 玩家未曾親眼見過長相的人（只聽過名字/傳聞，如紅手）不畫肖像、不建肖像檔，characters.json 中 faceKnown 為 false；親眼見到那回合才畫。
 - 身分揭曉（兩筆其實是同一人）時合併成一筆：保留見過的那張臉與 slug，被併掉的名字記入 aliases，不要讓同一人以兩個條目並存。
