@@ -64,8 +64,8 @@
     "theren": {
       "portrait": "muse/characters/theren.webp.b64",
       "contentType": "image/webp",
-      "bytes": 171264,
-      "sha256": "5e78aa422ba853f94d4b936733c335c23fc2acbe9a8ed2eda7e58cc0d4d03b6a"
+      "bytes": 162702,
+      "sha256": "c1a93ed97d2250cc19447ee554edaa8ca053cc3a8b9a4111130f232f8b693884"
     }
   }
 }

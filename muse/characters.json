@@ -603,8 +603,8 @@
       "aliases": "",
       "placeSlug": "",
       "faceKnown": true,
-      "appearance": "Tall, graceful, strikingly beautiful adult female elf, refined and fresh ethereal features, long silver-blond hair, pointed ears, intelligent tranquil eyes, deep blue and ivory embroidered scholar's robes with ink-stained cuffs, holding a fragment of an ancient carved stone tablet in a candlelit study. Character appearance canon corrected by player v2.12; hair, attire and pose are illustration choices.",
-      "knowledgeMd": "- 你的導師，留下指向灰橋的殘缺地圖與便條：「不要相信石門上的名字」。\n- 帳冊記載 Theren 特別顧問費 60 gp，工作為古代石刻文字，涉及 S-17。\n- 師徒關係對外保密；Theren 去向未知。\n- 玩家正式確立外貌：高挑、容貌清新脫俗的漂亮女性精靈；新版共享肖像取代原誤描。",
+      "appearance": "Tall, graceful, strikingly beautiful adult female elf of apparent human age approximately 30, refined and fresh ethereal features, long silver-blond hair, pointed ears, intelligent tranquil eyes, deep blue and ivory embroidered scholar's robes with ink-stained cuffs, holding a fragment of an ancient carved stone tablet in a candlelit study. Character appearance canon corrected by player v2.12 and v2.12a; hair, attire and pose are illustration choices.",
+      "knowledgeMd": "- 你的導師，留下指向灰橋的殘缺地圖與便條：「不要相信石門上的名字」。\n- 帳冊記載 Theren 特別顧問費 60 gp，工作為古代石刻文字，涉及 S-17。\n- 師徒關係對外保密；Theren 去向未知。\n- 玩家正式確立外貌：高挑、容貌清新脫俗的漂亮女性精靈；新版共享肖像取代原誤描。\n- v2.12a：外觀約等於人類30歲的年輕成年女性，精靈真實年齡尚未設定。",
       "intelLevel": "已確認",
       "sheet": {
         "abilities": {},
@@ -619,7 +619,7 @@
           },
           {
             "label": "外貌",
-            "value": "成年女性精靈・身材高挑・容貌清新脫俗"
+            "value": "成年女性精靈・外觀約人類30歲・身材高挑・容貌清新脫俗"
           }
         ],
         "skills": [],

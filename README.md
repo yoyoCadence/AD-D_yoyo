@@ -28,6 +28,6 @@
 目前無法從連接工具取得整個聊天最早期逐字稿；瀏覽器連接不可用，已存的早期資料是摘要與玩家提供的 PDF 可提取文字。transcripts 初始檔為可見區間的部分原文和回覆摘錄，並非全量匯出。完整原文待 ChatGPT 匯出或提供來源後補錄。PDF 原始二進位尚未同步。
 Repo 初始化時為 public；dm-only 只是目錄命名，非權限隔離。建議擁有人改為 private，避免公開劇透與私人對話。
 
-## 最新接續點（v2.12）
-2026-12-18：深秋第18日11:36，馬車事故現場。Silas婉拒帶艾瑞恩交差後，雙方轉談可能的未來委託；艾瑞恩提出由鎮上金匠代收口信，Silas同意可日後留話，但提醒先知會金匠。金匠尚未承諾，店名尚未在對話確立；不透露Edric授權或隱藏禮物。原搜索已結束，Silas、Dain、Brann與Grik/Mok尚未出發；Lysa自主跟蹤、Marek遠處接應維持。等待玩家自行決定下一步，不預設已加入紅手、已獲工作或付款；不重骰12。
+## 最新接續點（v2.12a）
+2026-12-18：深秋第18日11:37，艾瑞恩已與Silas一行道別，準備沿來時林間小徑提前返回磨坊外圍，以確認自主跟蹤中的Lysa狀態、通知撤退。Marek原分工維持，未確認新位置、未另下令。路線與抵達時間D20門檻已公布：1–5提前20–25分鐘，6–10提前10–20分鐘，11–15提前5–10分鐘，16–19幾乎同時抵達，20意外延誤。**尚未擲骰、尚未抵達磨坊或發出撤退通知。** Lysa在跟蹤對方，不是預設已在磨坊等待；接觸時依原暗號，不能自動成功。先前資源、契約、骰運不變。
 世界圖誌見 world/ATLAS.md、world/geography.json；小說素材見 novel/README.md、novel/STRATEGY_JOURNAL.md、novel/DECISION_TREE.md；最新對話摘錄見 transcripts/session_007_contact_and_portrait.md。角色共享肖像與名冊見 muse/characters.json、muse/characters/portraits.json；新版Theren肖像見 muse/characters/theren.webp.b64。
