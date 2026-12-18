@@ -1,265 +1,265 @@
 {
+  "note": "Muse 線地圖知識狀態。地理基準：根目錄 world/ATLAS.md + world/geography.json。level: visited=親訪亮起，heard=聽聞/公開常識淡色，unknown=雲霧遮蔽（不寫名稱）。親訪、嚮導帶路或取得地圖才解鎖。",
+  "currentPlaceSlug": "campfire",
   "characterPositions": [
     {
-      "name": "艾瑞恩・維爾",
-      "placeSlug": "campfire",
       "slug": "aeryn-vael",
-      "status": "player"
+      "name": "艾瑞恩・維爾",
+      "status": "player",
+      "placeSlug": "campfire"
     },
     {
-      "name": "持火把的弓箭手",
-      "placeSlug": "campfire",
       "slug": "torch-archer",
-      "status": "present"
+      "name": "持火把的弓箭手",
+      "status": "present",
+      "placeSlug": "campfire"
     },
     {
-      "name": "深色斗篷領頭者",
-      "placeSlug": "campfire",
       "slug": "cloaked-leader",
-      "status": "present"
+      "name": "深色斗篷領頭者",
+      "status": "present",
+      "placeSlug": "campfire"
     },
     {
-      "name": "營火旁弓箭手",
-      "placeSlug": "campfire",
       "slug": "camp-archer",
-      "status": "present"
+      "name": "營火旁弓箭手",
+      "status": "present",
+      "placeSlug": "campfire"
     },
     {
-      "name": "鎖子甲長劍壯漢",
-      "placeSlug": "campfire",
       "slug": "chainmail-brute",
-      "status": "present"
+      "name": "鎖子甲長劍壯漢",
+      "status": "present",
+      "placeSlug": "campfire"
     },
     {
-      "name": "馬雷克・多恩",
-      "placeSlug": "campfire",
       "slug": "marek-dorn",
-      "status": "hidden"
+      "name": "馬雷克・多恩",
+      "status": "hidden",
+      "placeSlug": "campfire"
     },
     {
-      "name": "艾德里克・哈爾文",
-      "placeSlug": "quarry",
       "slug": "edric-halven",
-      "status": "away"
+      "name": "艾德里克・哈爾文",
+      "status": "away",
+      "placeSlug": "quarry"
     },
     {
-      "name": "莫克",
-      "placeSlug": "quarry",
       "slug": "mok",
-      "status": "away"
+      "name": "莫克",
+      "status": "away",
+      "placeSlug": "quarry"
     }
   ],
-  "currentPlaceSlug": "campfire",
-  "note": "Muse 線地圖知識狀態。地理基準：根目錄 world/ATLAS.md + world/geography.json。level: visited=親訪亮起，heard=聽聞/公開常識淡色，unknown=雲霧遮蔽（不寫名稱）。親訪、嚮導帶路或取得地圖才解鎖。",
   "places": [
     {
+      "slug": "greybridge",
       "layer": "local",
       "level": "visited",
       "name": "灰橋鎮",
-      "note": "你已入城，在鐵蹄旅店住宿、觀察與會面；未走遍全鎮，未探索街區仍屬未知。",
-      "slug": "greybridge",
       "subtitle": "Greybridge｜特許商貿鎮",
-      "travel": "起點與補給中心"
+      "travel": "起點與補給中心",
+      "note": "你已入城，在鐵蹄旅店住宿、觀察與會面；未走遍全鎮，未探索街區仍屬未知。"
     },
     {
+      "slug": "campfire",
       "layer": "local",
       "level": "visited",
       "name": "城外林間營火處",
-      "note": "Marek 在暗處支援；Lysa 已脫離搜索前往舊採石坑。",
-      "slug": "campfire",
       "subtitle": "目前位置（概略）",
-      "travel": "確切座標未固定，標記僅為概略位置"
+      "travel": "確切座標未固定，標記僅為概略位置",
+      "note": "Marek 在暗處支援；Lysa 已脫離搜索前往舊採石坑。"
     },
     {
+      "slug": "carriage-site",
       "layer": "local",
       "level": "visited",
       "name": "馬車案發地",
-      "note": "親訪並處理過馬車與文件。",
-      "slug": "carriage-site",
       "subtitle": "翻覆馬車處",
-      "travel": "距灰橋約 45–60 分鐘（白晝估計）"
+      "travel": "距灰橋約 45–60 分鐘（白晝估計）",
+      "note": "親訪並處理過馬車與文件。"
     },
     {
+      "slug": "quarry",
       "layer": "local",
       "level": "visited",
       "name": "舊採石坑",
-      "note": "親訪會合 Edric、Mok 之處。",
-      "slug": "quarry",
       "subtitle": "藏身處",
-      "travel": "距馬車案發地約 15–25 分鐘（白晝估計）"
+      "travel": "距馬車案發地約 15–25 分鐘（白晝估計）",
+      "note": "親訪會合 Edric、Mok 之處。"
     },
     {
+      "slug": "old-mill",
       "layer": "local",
       "level": "heard",
       "name": "北方舊磨坊",
-      "note": "只知方位與用途說法；親訪或取得可靠地圖後才會開啟。",
-      "slug": "old-mill",
       "subtitle": "聽聞・未親訪",
-      "travel": "案發地以北約 1 小時（聽聞，未驗證）"
+      "travel": "案發地以北約 1 小時（聽聞，未驗證）",
+      "note": "只知方位與用途說法；親訪或取得可靠地圖後才會開啟。"
     },
     {
+      "slug": "forest-fork",
+      "layer": "local",
+      "level": "unknown"
+    },
+    {
+      "slug": "tribal-periphery",
       "layer": "local",
       "level": "unknown",
-      "slug": "forest-fork"
+      "privateMarker": true
     },
     {
-      "layer": "local",
-      "level": "unknown",
-      "privateMarker": true,
-      "slug": "tribal-periphery"
-    },
-    {
+      "slug": "greybridge-region",
       "layer": "region",
       "level": "visited",
       "name": "灰橋鎮",
-      "note": "已親訪。",
-      "slug": "greybridge-region",
       "subtitle": "Greybridge｜約 1,600 人",
-      "travel": "你目前在灰橋一帶"
+      "travel": "你目前在灰橋一帶",
+      "note": "已親訪。"
     },
     {
+      "slug": "harvestwick",
       "layer": "region",
       "level": "heard",
       "name": "麥灣",
-      "note": "",
-      "slug": "harvestwick",
       "subtitle": "Harvestwick｜約 380 人",
-      "travel": "灰橋以南陸路 17 km，半日至一日"
+      "travel": "灰橋以南陸路 17 km，半日至一日",
+      "note": ""
     },
     {
+      "slug": "stoneford",
       "layer": "region",
       "level": "heard",
       "name": "石渡",
-      "note": "",
-      "slug": "stoneford",
       "subtitle": "Stoneford｜約 900 人",
-      "travel": "灰橋以東陸路 32 km，1–2 日"
+      "travel": "灰橋以東陸路 32 km，1–2 日",
+      "note": ""
     },
     {
+      "slug": "westmere",
       "layer": "region",
       "level": "heard",
       "name": "西澤",
-      "note": "",
-      "slug": "westmere",
       "subtitle": "Westmere｜約 650 人",
-      "travel": "灰橋以西陸路 42 km，約 2 日"
+      "travel": "灰橋以西陸路 42 km，約 2 日",
+      "note": ""
     },
     {
+      "slug": "brookwatch",
       "layer": "region",
       "level": "heard",
       "name": "溪望",
-      "note": "",
-      "slug": "brookwatch",
       "subtitle": "Brookwatch｜約 720 人",
-      "travel": "灰橋以北陸路 44 km，約 2 日"
+      "travel": "灰橋以北陸路 44 km，約 2 日",
+      "note": ""
     },
     {
+      "slug": "ravenholt",
       "layer": "region",
       "level": "heard",
       "name": "灰鴉堡",
-      "note": "",
-      "slug": "ravenholt",
       "subtitle": "Ravenholt｜約 5,500 人",
-      "travel": "灰橋以南經麥灣陸路 56 km，2–3 日"
+      "travel": "灰橋以南經麥灣陸路 56 km，2–3 日",
+      "note": ""
     },
     {
+      "slug": "northpass",
       "layer": "region",
       "level": "heard",
       "name": "北隘",
-      "note": "",
-      "slug": "northpass",
       "subtitle": "Northpass｜約 430 人",
-      "travel": "灰橋以北經溪望陸路 114 km，4–6 日"
+      "travel": "灰橋以北經溪望陸路 114 km，4–6 日",
+      "note": ""
     },
     {
+      "slug": "dawncrown",
       "layer": "region",
       "level": "heard",
       "name": "晨冠城",
-      "note": "",
-      "slug": "dawncrown",
       "subtitle": "Dawncrown｜瓦爾登王都，約 48,000 人",
-      "travel": "灰橋以南經麥灣、灰鴉堡陸路 234 km，8–10 日"
+      "travel": "灰橋以南經麥灣、灰鴉堡陸路 234 km，8–10 日",
+      "note": ""
     },
     {
+      "slug": "valden",
       "layer": "world",
       "level": "heard",
       "name": "瓦爾登王國",
-      "note": "僅灰橋一帶親訪，其餘為公開常識。",
-      "slug": "valden",
       "subtitle": "Valden｜王都晨冠城 Dawncrown",
-      "travel": "你目前在此國北緣"
+      "travel": "你目前在此國北緣",
+      "note": "僅灰橋一帶親訪，其餘為公開常識。"
     },
     {
+      "slug": "greycrest",
       "layer": "world",
       "level": "heard",
       "name": "灰脊諸領同盟",
-      "note": "",
-      "slug": "greycrest",
       "subtitle": "Greycrest｜石議城 Stonecouncil",
-      "travel": "洛薩恩北部山區"
+      "travel": "洛薩恩北部山區",
+      "note": ""
     },
     {
+      "slug": "aeshwood",
       "layer": "world",
       "level": "heard",
       "name": "艾森林諸邦",
-      "note": "",
-      "slug": "aeshwood",
       "subtitle": "Aeshwood｜銀葉議庭 Silverleaf",
-      "travel": "洛薩恩西北古林"
+      "travel": "洛薩恩西北古林",
+      "note": ""
     },
     {
+      "slug": "tidehaven",
       "layer": "world",
       "level": "heard",
       "name": "潮灣自由港聯盟",
-      "note": "",
-      "slug": "tidehaven",
       "subtitle": "Tidehaven｜鹽冠港 Saltcrown",
-      "travel": "洛薩恩西南海岸"
+      "travel": "洛薩恩西南海岸",
+      "note": ""
     },
     {
+      "slug": "sarnor",
       "layer": "world",
       "level": "heard",
       "name": "薩洛恩帝國",
-      "note": "",
-      "slug": "sarnor",
       "subtitle": "Sarnor｜白璧城 Veyr",
-      "travel": "洛薩恩東部平原"
+      "travel": "洛薩恩東部平原",
+      "note": ""
     },
     {
+      "slug": "amberstep",
       "layer": "world",
       "level": "heard",
       "name": "南原諸城邦",
-      "note": "",
-      "slug": "amberstep",
       "subtitle": "Amberstep｜琥珀渡 Amberford（最大商埠，非共同首都）",
-      "travel": "洛薩恩南部"
+      "travel": "洛薩恩南部",
+      "note": ""
     },
     {
+      "slug": "serath",
       "layer": "world",
       "level": "heard",
       "name": "塞拉斯",
-      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。",
-      "slug": "serath",
       "subtitle": "Serath｜西洋彼岸",
-      "travel": "西洋彼岸，細節未知"
+      "travel": "西洋彼岸，細節未知",
+      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。"
     },
     {
+      "slug": "iskar",
       "layer": "world",
       "level": "heard",
       "name": "伊斯卡爾",
-      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。",
-      "slug": "iskar",
       "subtitle": "Iskar｜東洋彼岸",
-      "travel": "東洋彼岸，細節未知"
+      "travel": "東洋彼岸，細節未知",
+      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。"
     },
     {
+      "slug": "southwake",
       "layer": "world",
       "level": "heard",
       "name": "南潮群島",
-      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。",
-      "slug": "southwake",
       "subtitle": "Southwake Isles｜南方暖海",
-      "travel": "南方暖海，細節未知"
+      "travel": "南方暖海，細節未知",
+      "note": "海外細節雲霧遮蔽，取得海圖或親訪才開啟。"
     }
   ]
 }

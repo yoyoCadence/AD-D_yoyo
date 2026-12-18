@@ -1,5 +1,5 @@
 {
-  "note": "Muse 線人物肖像索引：portrait 為 repo 內 base64 文字檔（每行 76 字），解碼即 webp 圖；sha256 與 bytes 為解碼後圖檔的雜湊與大小，驗證兩邊是同一張臉。未曾見面的人（faceKnown=false）沒有肖像，不在此列。",
+  "note": "肖像 base64 文字檔索引：portrait 為 repo 內路徑，解碼即 webp 圖；sha256/bytes 為解碼後原始位元組，用來驗證兩線同一張臉。未曾見面者無肖像、不在此列。",
   "portraits": {
     "aeryn-vael": {
       "portrait": "muse/characters/aeryn-vael.webp.b64",

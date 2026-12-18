@@ -1,89 +1,89 @@
 {
+  "note": "玩家背包/裝備。qty 為 null 表示未計量。沒有任務日誌，戰役保持自由行動。",
   "items": [
     {
-      "category": "裝備",
-      "equipped": true,
       "name": "長弓",
-      "note": "隨身，箭袋在背上",
-      "qty": 1
-    },
-    {
+      "qty": 1,
       "category": "裝備",
-      "equipped": true,
+      "note": "隨身，箭袋在背上",
+      "equipped": true
+    },
+    {
       "name": "旅行斗篷",
+      "qty": 1,
+      "category": "裝備",
       "note": "假裝普通旅人中",
-      "qty": 1
+      "equipped": true
     },
     {
-      "category": "消耗品",
-      "equipped": false,
       "name": "箭矢（flight）",
+      "qty": 11,
+      "category": "消耗品",
       "note": "",
-      "qty": 11
+      "equipped": false
     },
     {
-      "category": "消耗品",
-      "equipped": false,
       "name": "箭矢（sheaf）",
-      "note": "",
-      "qty": 6
-    },
-    {
+      "qty": 6,
       "category": "消耗品",
-      "equipped": false,
+      "note": "",
+      "equipped": false
+    },
+    {
       "name": "乾糧",
+      "qty": null,
+      "category": "消耗品",
       "note": "冷的，正想借火熱食",
-      "qty": null
+      "equipped": false
     },
     {
-      "category": "金錢",
-      "equipped": false,
       "name": "金幣 gp",
-      "note": "",
-      "qty": 41
-    },
-    {
+      "qty": 41,
       "category": "金錢",
-      "equipped": false,
-      "name": "銀幣 sp",
       "note": "",
-      "qty": 9
+      "equipped": false
     },
     {
-      "category": "重要物品",
-      "equipped": false,
+      "name": "銀幣 sp",
+      "qty": 9,
+      "category": "金錢",
+      "note": "",
+      "equipped": false
+    },
+    {
       "name": "法術書",
+      "qty": 1,
+      "category": "重要物品",
       "note": "Read Magic、Detect Magic、Chill Touch、Armor、Mending、Protection from Evil；法術位 0/1，Armor 已施放",
-      "qty": 1
+      "equipped": false
     },
     {
-      "category": "重要物品",
-      "equipped": false,
       "name": "藍石英",
+      "qty": 1,
+      "category": "重要物品",
       "note": "Edric 抵押品，估值約 20 gp",
-      "qty": 1
+      "equipped": false
     },
     {
-      "category": "重要物品",
-      "equipped": false,
       "name": "導師的殘圖與便條",
+      "qty": 1,
+      "category": "重要物品",
       "note": "「不要相信石門上的名字」",
-      "qty": 1
+      "equipped": false
     },
     {
-      "category": "重要物品",
-      "equipped": false,
       "name": "Edric 介紹函與提款函",
+      "qty": 1,
+      "category": "重要物品",
       "note": "授權向私人金匠提領 80 gp，尚未提領",
-      "qty": 1
+      "equipped": false
     },
     {
-      "category": "重要物品",
-      "equipped": false,
       "name": "馬車文件與帳冊",
+      "qty": 1,
+      "category": "重要物品",
       "note": "14 頁異常帳目、S-17 標記、V.S. 簽署 23 筆",
-      "qty": 1
+      "equipped": false
     }
-  ],
-  "note": "玩家背包/裝備。qty 為 null 表示未計量。沒有任務日誌，戰役保持自由行動。"
+  ]
 }

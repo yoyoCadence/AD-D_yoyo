@@ -50,3 +50,4 @@
 - 瓦里克・塞恩（varrick-seln）｜known｜情報：高度懷疑｜尚未接觸；帳目疑點重大但無定罪證據。｜未曾見面，無肖像
 - 海倫娜・莫爾斯（helena-mors）｜known｜情報：未知｜尚未接觸；可信度未確認。｜未曾見面，無肖像
 - 塞倫（theren）｜known｜情報：已確認｜研究古代文字後失蹤，生死與失蹤主因未確認。｜肖像：muse/characters/theren.webp.b64
+- Edric 的私人金匠（edric-private-goldsmith）｜known｜情報：已確認｜尚未接觸；憑 Edric 的提款授權函可提領 80 gp（尚未提領）；通常 09:00 營業、深夜歇業。｜態度：尚未接觸｜未曾見面，無肖像
