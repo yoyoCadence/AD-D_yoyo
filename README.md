@@ -28,7 +28,7 @@
 目前無法從連接工具取得整個聊天最早期逐字稿；瀏覽器連接不可用，已存的早期資料是摘要與玩家提供的 PDF 可提取文字。transcripts 初始檔為可見區間的部分原文和回覆摘錄，並非全量匯出。完整原文待 ChatGPT 匯出或提供來源後補錄。PDF 原始二進位尚未同步。
 Repo 初始化時為 public；dm-only 只是目錄命名，非權限隔離。建議擁有人改為 private，避免公開劇透與私人對話。
 
-## 最新接續點（v2.12b）
-2026-12-18：深秋第18日11:37，艾瑞恩已與Silas一行道別，準備沿來時林間小徑提前返回磨坊外圍，以確認留守調查中的Lysa狀態、通知撤退。Marek原分工維持，未確認新位置、未另下令。路線與抵達時間D20門檻已公布：1–5提前20–25分鐘，6–10提前10–20分鐘，11–15提前5–10分鐘，16–19幾乎同時抵達，20意外延誤。**尚未擲骰、尚未抵達磨坊或發出撤退通知。** Lysa從約09:51到11:37已有近兩小時獨立調查時間；成果、實際位置、是否成功潛入均待後續判定／回報。先前資源、契約、骰運不變。
+## 最新接續點（v2.13）
+2026-12-18：深秋第18日13:14，磨坊外圍較遠林間會合處，艾瑞恩、Lysa、Marek、Grik、Mok五人都在，交差告一段落。紅手拒付30 gp尾款，留置受損書籍與黃銅名牌；真實帳冊內容另存。艾瑞恩同意前往看望Edric、確認哥布林合作報酬，之後找私人金匠提領行動經費並結算傭兵薪酬。Lysa提醒不宜讓剛接觸紅手的哥布林直接知道安全落腳處，建議Marek陪兩名哥布林在安全屋之外適當會合處等候、Lysa帶艾瑞恩先見Edric、重新確認20 gp原條件及支付方式；等待玩家接受或提出其他安排。尚未出發、未見Edric、未領錢或付款，未擲下一段旅途骰；不擅定安全屋位置、路程、商人身體最新情況。
 角色與部署勘誤：玩家更正：Lysa 自09:51外出隊伍離開後留在紅磨坊附近，目標是尋找潛入機會、調查線索及可能的寶物。先前存檔按條件分支記成跟蹤外出隊，這一部署以本次玩家確認為準；不改其他已完成骰點，也不擅定她已潛入、已被發現或取得物品。Marek仍遠處接應。 Theren 最新外觀約20歲、真實年齡未設定。
-世界圖誌見 world/ATLAS.md、world/geography.json；小說素材見 novel/README.md、novel/STRATEGY_JOURNAL.md、novel/DECISION_TREE.md；最新對話摘錄見 transcripts/session_007_contact_and_portrait.md。角色共享肖像與名冊見 muse/characters.json、muse/characters/portraits.json；新版Theren肖像見 muse/characters/theren.webp.b64。
+世界圖誌見 world/ATLAS.md、world/geography.json；小說素材見 novel/README.md、novel/STRATEGY_JOURNAL.md、novel/DECISION_TREE.md；最新對話摘錄見 transcripts/session_008_mill_handover.md。角色共享肖像與名冊見 muse/characters.json、muse/characters/portraits.json；新版Theren肖像見 muse/characters/theren.webp.b64。
